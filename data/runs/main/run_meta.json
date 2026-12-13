@@ -1,0 +1,272 @@
+{
+ "tag": "main",
+ "set": "main",
+ "blocklist": true,
+ "questions": [
+  "174539439157212566-s9",
+  "174539439157206587-s13",
+  "174539437328598115-s11",
+  "174539438038821105-s7",
+  "174539435004616206-s1",
+  "174539439157217820-s7",
+  "174539439157205007-s16",
+  "174539438852606280-s12",
+  "174539434801879701-s4",
+  "174539438851459151-s9",
+  "174539438241475933-s15",
+  "174539436220558237-s10",
+  "174539438852819396-s11",
+  "174539438953077108-s7",
+  "174539436421779192-s3",
+  "174539434801873399-s2",
+  "174539435004908668-s8",
+  "174539439054075464-s17",
+  "174539438749161930-s4",
+  "174539438241478115-s21",
+  "174539435004611846-s2",
+  "174539437530235575-s4",
+  "174539434801873399-s9",
+  "174539435612747593-s9",
+  "174539439157202848-s7",
+  "174539438039228977-s11",
+  "174539435917956837-s11",
+  "174539435004616490-s3",
+  "174539435004618401-s4",
+  "174539436220218068-s8",
+  "174539435309852955-s8",
+  "174539434801876440-s15",
+  "174539435713973020-s44",
+  "174539438544225320-s82",
+  "174539436119938600-s20",
+  "174539434801735418-s16",
+  "174539439257808560-s3",
+  "174539435004075263-s9",
+  "174539437026127744-s7",
+  "174539437126864497-s17",
+  "174539438038824150-s5",
+  "174539438750009024-s4",
+  "174539438039518782-s8",
+  "174539438037955213-s20",
+  "174539435511786112-s13",
+  "174539439155434577-s5",
+  "174539434903854712-s16",
+  "174539438341789630-s3",
+  "174539437834087785-s18",
+  "174539435004473937-s5",
+  "174539434801611044-s7",
+  "174539438341794013-s7",
+  "174539436018562418-s0",
+  "174539437429547933-s3",
+  "174539435004904446-s13",
+  "174539435004072157-s34",
+  "174539437734088346-s3",
+  "174539435410625005-s9",
+  "174539439054049878-s10",
+  "174539438444021667-s5",
+  "174539438852814273-s0",
+  "174539437936967904-s6",
+  "174539437026502730-s5",
+  "174539436421772028-s1",
+  "174539435512238949-s10",
+  "17434250109873-s14",
+  "174539435309371975-s17",
+  "174539439257292950-s10",
+  "174539435714013111-s8",
+  "174539436220213051-s16",
+  "174539437937094579-s4",
+  "174539438852609768-s2",
+  "174539434801617246-s10",
+  "174539434801978769-s2",
+  "174539438749845307-s11",
+  "174539438749884137-s2",
+  "174539435612738512-s42",
+  "174539435612595759-s12",
+  "174539438852222473-s6",
+  "174539438852224294-s9",
+  "174539435612736217-s35",
+  "174539437530235772-s6",
+  "174539435714015506-s6",
+  "174539438852229846-s27",
+  "174539438341756038-s6",
+  "174539435004479798-s29",
+  "174539438140616292-s5",
+  "174539435004618401-s8",
+  "174539435816833508-s3",
+  "174539438646309128-s6",
+  "174539438851457347-s3",
+  "174539437328282572-s5",
+  "174539439055016897-s2",
+  "174539438341745996-s7",
+  "174539434801871687-s6",
+  "174539438342207399-s2",
+  "174539438852606280-s17",
+  "174539434700384356-s1",
+  "174539439054048997-s6",
+  "174539435714017536-s26"
+ ],
+ "started": "2026-12-13T15:16:10+0530",
+ "api_config": {
+  "exa": {
+   "method": "POST",
+   "url": "https://api.exa.ai/search",
+   "auth_header": "x-api-key",
+   "auth_prefix": "",
+   "key_env": "EXA_API_KEY",
+   "body": {
+    "query": "{question}",
+    "type": "auto",
+    "category": "publication",
+    "excludeDomains": "{blocklist}",
+    "contents": {
+     "highlights": true
+    }
+   },
+   "blocklist": "all",
+   "empty_result": null,
+   "docs": {
+    "reference": "https://exa.ai/docs/reference/search.md",
+    "changelog": "https://exa.ai/docs/changelog.md",
+    "api_spec_version": "2.0.0",
+    "latest_changelog_entry": "2026-12-02 Exa Decisions",
+    "documented_defaults": "numResults 10; type auto; contents.text false; contents.highlights false",
+    "blocklist_syntax": "hostname or hostname with a path prefix",
+    "price": "$7 per 1k requests (up to 10 results; text and highlights for the first 10 included)",
+    "search_release": "news coverage: Exa 3.0 (Oct 2026); no '3.1' found in Exa docs or changelog on 2026-12-11; the API has no version parameter, every call uses the live release"
+   },
+   "non_default": "contents.highlights=true (Exa's default returns no page text, so HANDED_OVER would be 0 by construction; highlights return the same results at the same price; user decision 2026-12-11). Flag Exa as the one API with a non-default setting."
+  },
+  "valyu": {
+   "method": "POST",
+   "url": "https://api.valyu.ai/v1/search",
+   "auth_header": "x-api-key",
+   "auth_prefix": "",
+   "key_env": "VALYU_API_KEY",
+   "body": {
+    "query": "{question}",
+    "included_sources": [
+     "academic"
+    ],
+    "excluded_sources": "{blocklist}"
+   },
+   "blocklist": [],
+   "empty_result": null,
+   "docs": {
+    "reference": "https://docs.valyu.ai/api-reference/endpoint/search.md",
+    "changelog": "https://docs.valyu.ai/changelog/sdk-and-api.md",
+    "api_spec_version": "2.3.0",
+    "latest_changelog_entry": "2026-12-10 Monitor API (latest Search entry 2026-10-21)",
+    "documented_defaults": "max_num_results 5; search_type all; relevance_threshold 0.5; response_length short (25,000 chars); is_tool_call true",
+    "blocklist_syntax": "domains, URLs, dataset ids, presets; paths documented for included_sources only; 'If both included_sources and excluded_sources are set, included_sources wins'",
+    "price": "per result: web 0.1 credit, arXiv/PubMed/bioRxiv/medRxiv 0.05 credit (1,600 credits per $10)"
+   },
+   "blocklist_note": "no exclusions sent (user decision 2026-12-11): any arXiv path in excluded_sources made Valyu return 0 results, even for unrelated PubMed papers; with included_sources ['academic'] Valyu returned no web pages in any test, so the only benchmark item it can return is the ResearchQA paper, dropped in processing step 2"
+  },
+  "parallel": {
+   "method": "POST",
+   "url": "https://api.parallel.ai/v1/search",
+   "auth_header": "x-api-key",
+   "auth_prefix": "",
+   "key_env": "PARALLEL_API_KEY",
+   "body": {
+    "objective": "{question}",
+    "search_queries": [
+     "{question}"
+    ],
+    "advanced_settings": {
+     "source_policy": {
+      "exclude_domains": "{blocklist}"
+     }
+    }
+   },
+   "blocklist": "all",
+   "empty_result": null,
+   "docs": {
+    "reference": "https://docs.parallel.ai/api-reference/search/search.md",
+    "changelog": "https://docs.parallel.ai/resources/changelog.md",
+    "api_spec_version": "0.1.2",
+    "latest_changelog_entry": "2026-12-10 Parallel for Personal Agents",
+    "documented_defaults": "mode advanced; max_results 10; excerpts on (length undocumented); no live fetch",
+    "blocklist_syntax": "domains or domain/path prefixes, case-sensitive at segment boundaries, no scheme; 200 entries combined",
+    "price": "$5 per 1k requests (advanced, 10 results)",
+    "note": "docs advise against sending the raw question as both objective and search_queries, and cap each search query at 200 characters; the user chose this request shape anyway (2026-12-11)"
+   },
+   "blocklist_note": "matches whole path segments: versioned arXiv URLs (2509.00496v2) and aclanthology '.pdf' get through; accepted, caught in processing step 2 (user decision 2026-12-11)"
+  },
+  "linkup": {
+   "method": "POST",
+   "url": "https://api.linkup.so/v1/search",
+   "auth_header": "Authorization",
+   "auth_prefix": "Bearer ",
+   "key_env": "LINKUP_API_KEY",
+   "body": {
+    "q": "{question}",
+    "depth": "fast",
+    "outputType": "searchResults",
+    "excludeDomains": "{blocklist}"
+   },
+   "blocklist": "all",
+   "empty_result": {
+    "status": 400,
+    "contains": "SEARCH_QUERY_NO_RESULT"
+   },
+   "docs": {
+    "reference": "https://docs.linkup.so/pages/documentation/api-reference/endpoint/post-search.md",
+    "changelog": "https://docs.linkup.so/llms.txt",
+    "api_spec_version": "1.0",
+    "latest_changelog_entry": "2026-12-01 10 results by default",
+    "documented_defaults": "depth required, no API default ('fast' is 'the recommended default for most agentic applications'); maxResults 10; maxTokensPerSnippet unset = all relevant passages",
+    "blocklist_syntax": "domains; paths not documented",
+    "price": "$0.005 per call (fast, searchResults)"
+   },
+   "blocklist_note": "path entries accepted and removed the listed pages in the 2026-12-11 check"
+  },
+  "keenable": {
+   "method": "POST",
+   "url": "https://api.keenable.ai/v1/search",
+   "auth_header": "X-API-Key",
+   "auth_prefix": "",
+   "key_env": "KEENABLE_API_KEY",
+   "body": {
+    "query": "{question}",
+    "exclude_domains": "{blocklist}"
+   },
+   "blocklist": [
+    "cylumn.com"
+   ],
+   "empty_result": null,
+   "docs": {
+    "reference": "https://docs.keenable.ai/api-reference/search.md",
+    "changelog": "https://docs.keenable.ai/changelog.md",
+    "api_spec_version": "path /v1",
+    "latest_changelog_entry": "2026-12-10 Live Monitors",
+    "documented_defaults": "mode pro; max_results 10; snippet length undocumented ('often run to several thousand characters')",
+    "blocklist_syntax": "whole hosts only (subdomains included); a path returns 400 invalid_filter",
+    "price": "$4 per 1k requests (pro)"
+   },
+   "blocklist_note": "whole hosts only; path entries return 400 invalid_filter (confirmed 2026-12-11); other 9 entries caught in processing step 2"
+  },
+  "firecrawl": {
+   "method": "POST",
+   "url": "https://api.firecrawl.dev/v2/search",
+   "auth_header": "Authorization",
+   "auth_prefix": "Bearer ",
+   "key_env": "FIRECRAWL_API_KEY",
+   "body": {
+    "query": "{question}"
+   },
+   "blocklist": [],
+   "empty_result": null,
+   "docs": {
+    "reference": "https://docs.firecrawl.dev/api-reference/endpoint/search",
+    "changelog": "https://www.firecrawl.dev/changelog",
+    "api_spec_version": "v2",
+    "latest_changelog_entry": "2026-12-11 Marketing Teardown skill (latest search entry 2026-12-09 Free search for Firecrawl Local)",
+    "documented_defaults": "limit 10; sources ['web']; categories [] (no filter); country US; timeout 60000 ms; highlights true (query-relevant excerpts in description); scrapeOptions {} (no page scrape)",
+    "blocklist_syntax": "excludeDomains: hostnames only, without protocol or path (added to the query as -site: operators); query maxLength 500",
+    "price": "2 credits per 10 results, rounded up; scraping adds 1 credit per page (not used). Plans (firecrawl.dev/pricing, effective 2026-09-04, read 2026-12-13): Free 1,000 credits/month; Hobby $19/month for 5,000; Standard $99 for 100,000; Growth $399 for 500,000; Scale $749 for 1,000,000. Study cost uses Hobby's $0.0038 per credit (protocol D37)",
+    "live_check_2026_12_13": "HTTP 200, 10 results in data.web[] with url, title, description (~160-190 chars), position; creditsUsed 2 (data/checks/firecrawl-2026-12-13.json, validation-split question)"
+   },
+   "blocklist_note": "no exclusions sent (user decision 2026-12-13): excludeDomains takes hostnames only; the ResearchQA paper and pages are caught in processing step 2"
+  }
+ }
+}
