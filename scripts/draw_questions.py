@@ -23,6 +23,7 @@ def main() -> int:
     records = load_test()
     by_id = {r["id"]: r for r in records}
     excluded = set(json.loads((CONFIG / "excluded_rqa50.json").read_text())["ids"])
+    skip = {x["id"]: x["reason"] for x in json.loads((CONFIG / "skipped_questions.json").read_text())["questions"]}
     p = draw.plan(records, seed, exclude=excluded)
     tag_records: dict[str, dict] = {}
 
@@ -32,7 +33,7 @@ def main() -> int:
             tag_records[qid] = rec
             print(f"  tagged {d[:22]:22s} {qid} {rec['n_checkable']}/{rec['n_items']}", flush=True)
             return rec["n_checkable"]
-        return d, draw.walk_domain(p["orders"][d], p["main_quota"][d], p["pilot_quota"][d], n_checkable)
+        return d, draw.walk_domain(p["orders"][d], p["main_quota"][d], p["pilot_quota"][d], n_checkable, skip)
 
     with ThreadPoolExecutor(len(p["domains"])) as ex:
         walks = dict(ex.map(run_domain, p["domains"]))
@@ -45,6 +46,7 @@ def main() -> int:
         "created": datetime.now(timezone.utc).isoformat(),
         "seed": seed,
         "excluded": {"file": "config/excluded_rqa50.json", "n": len(excluded)},
+        "skipped": {"file": "config/skipped_questions.json", "ids": sorted(skip)},
         "dataset": {k: dataset[k] for k in ("source", "revision", "split", "sha256")},
         "rule": {"min_checkable": draw.MIN_CHECKABLE, "main_total": draw.MAIN_TOTAL, "pilot_total": draw.PILOT_TOTAL},
         "tagger": {"model": claude_cli.MODEL, "effort": claude_cli.EFFORT, "prompt_key": tagging.prompt_key(),

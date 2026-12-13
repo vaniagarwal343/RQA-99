@@ -44,12 +44,20 @@ def plan(records: list[dict], seed: int, exclude: frozenset[str] | set[str] = fr
 
 
 def walk_domain(order: list[str], main_quota: int, pilot_quota: int,
-                n_checkable: Callable[[str], int]) -> dict:
-    """Walk one domain's order; n_checkable(qid) tags the question on demand."""
+                n_checkable: Callable[[str], int], skip: dict[str, str] | None = None) -> dict:
+    """Walk one domain's order; n_checkable(qid) tags the question on demand.
+
+    skip maps question ids to a reason: each is rejected where the walk meets
+    it, without being tagged (protocol D39).
+    """
+    skip = skip or {}
     main, pilot, rejected = [], [], []
     for pos, qid in enumerate(order):
         if len(main) >= main_quota and len(pilot) >= pilot_quota:
             break
+        if qid in skip:
+            rejected.append({"id": qid, "position": pos, "n_checkable": None, "skipped": skip[qid]})
+            continue
         k = n_checkable(qid)
         if k >= MIN_CHECKABLE:
             (main if len(main) < main_quota else pilot).append({"id": qid, "position": pos, "n_checkable": k})

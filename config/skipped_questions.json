@@ -1,0 +1,6 @@
+{
+ "_doc": "Questions rejected by id where the draw's walk meets them, without being tagged (protocol D39). Each was named by the study owner; there is no general rule.",
+ "questions": [
+  {"id": "174539439157202310-s4", "general_domain": "Social Sciences", "date": "2026-12-13", "reason": "tagger call refused 4 times by Opus 5.5's safety filter (AUP flag on a biology topic); skipped by the owner's decision"}
+ ]
+}

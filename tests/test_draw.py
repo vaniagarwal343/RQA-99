@@ -69,3 +69,15 @@ def test_real_draw_never_reuses_rqa50_questions():
     assert len(excluded) == 58
     p = draw.plan(load_test(), seed, exclude=excluded)
     assert not excluded & {i for o in p["orders"].values() for i in o}
+
+
+def test_walk_skips_named_questions_without_tagging():
+    seen = []
+    def nc(q):
+        seen.append(q)
+        return 9
+    w = draw.walk_domain(["a", "b", "c", "d"], main_quota=2, pilot_quota=1, n_checkable=nc, skip={"b": "refused"})
+    assert "b" not in seen
+    assert [x["id"] for x in w["main"]] == ["a", "c"] and [x["id"] for x in w["pilot"]] == ["d"]
+    assert w["rejected"] == [{"id": "b", "position": 1, "n_checkable": None, "skipped": "refused"}]
+    assert w["walked"] == 4
