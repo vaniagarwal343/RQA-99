@@ -1,0 +1,29 @@
+{
+ "main": {
+  "family": "Anthropic Claude",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "interface": "claude CLI 2.1.345, -p, owner's subscription",
+  "used_for": [
+   "rubric tagging",
+   "survey check",
+   "support (FOUND, HANDED_OVER, SURVEYS_KEPT)"
+  ]
+ },
+ "second": {
+  "family": "OpenAI GPT",
+  "model": "gpt-6.1-terra",
+  "effort": "high",
+  "interface": "codex CLI 0.162.1, exec, owner's ChatGPT login",
+  "used_for": [
+   "support, every pilot judgment",
+   "support, a seeded random 10% of main-run judgment units"
+  ]
+ },
+ "isolation": "see protocol D03 and rqa100/claude_cli.py, rqa100/codex_cli.py",
+ "quote_check": "a yes counts only if its quote is an exact substring of the text judged, after collapsing whitespace",
+ "chunking": {
+  "chunk_chars": 200000,
+  "overlap_chars": 2000
+ }
+}

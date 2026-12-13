@@ -1,0 +1,24 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# downloaded dataset and caches (provenance is recorded in config/)
+/data/raw/
+/data/cache/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# os
+.DS_Store
+*.egg-info/
+/data/checks/
+/data/spotcheck/
+/data/runs/*
+!/data/runs/main/
+/data/runs/main/processed/
+/data/runs/main/judgments/

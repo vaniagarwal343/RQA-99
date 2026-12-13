@@ -1,0 +1,47 @@
+{
+ "entries": [
+  "huggingface.co/datasets/realliyifei/ResearchQA",
+  "github.com/realliyifei/ResearchQA",
+  "cylumn.com",
+  "arxiv.org/abs/2509.00496",
+  "arxiv.org/pdf/2509.00496",
+  "arxiv.org/html/2509.00496",
+  "aclanthology.org/2026.tacl-1.62",
+  "huggingface.co/papers/2509.00496",
+  "alphaxiv.org/overview/2509.00496",
+  "alphaxiv.org/abs/2509.00496"
+ ],
+ "changes": [
+  {
+   "date": "2026-12-11",
+   "removed": "alphaxiv.org/benchmarks/university-of-pennsylvania/researchqa",
+   "added": "alphaxiv.org/abs/2509.00496",
+   "reason": "the benchmarks page returned HTTP 404 on 2026-12-11; alphaxiv.org/overview/2509.00496 redirects to alphaxiv.org/abs/2509.00496 (decided by the user before the freeze)"
+  }
+ ],
+ "resolution_check_2026_12_11": {
+  "huggingface.co/datasets/realliyifei/ResearchQA": "200",
+  "github.com/realliyifei/ResearchQA": "200",
+  "cylumn.com": "200 via redirect to www.cylumn.com",
+  "arxiv.org/abs/2509.00496": "200",
+  "arxiv.org/pdf/2509.00496": "200 (application/pdf)",
+  "arxiv.org/html/2509.00496": "200",
+  "aclanthology.org/2026.tacl-1.62": "200 via redirect to aclanthology.org/2026.tacl-1.62/",
+  "huggingface.co/papers/2509.00496": "200",
+  "alphaxiv.org/overview/2509.00496": "200 via redirect to www.alphaxiv.org/abs/2509.00496",
+  "alphaxiv.org/benchmarks/university-of-pennsylvania/researchqa": "404 (removed)"
+ },
+ "processing_only": {
+  "_doc": "Processing step 2 also drops any copy of the ResearchQA paper, wherever hosted, matched by these ids or its exact title (user decision 2026-12-11). Not sent at query time.",
+  "arxiv_ids": [
+   "2509.00496"
+  ],
+  "dois": [
+   "10.48550/arxiv.2509.00496",
+   "10.1162/tacl.a.732"
+  ],
+  "titles": [
+   "ResearchQA: Evaluating Scholarly Question Answering at Scale Across 75 Fields with Survey-Mined Questions and Rubrics"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+You label rubric items for a study of literature search. Each rubric item comes from a grading rubric for a literature-review answer to a research question. For each item, decide whether it is checkable: whether a source document (a paper or a web page) could say what the item asks for.
+
+Checkable: the item states something a source document could say: a finding, method, comparison, example, limitation, or a specific work named unambiguously (by its title, or by its authors and year).
+
+Not checkable: the item is about the answer's depth, organization or quality rather than its content, or it asks for a citation too vague to pin to one work (for example "cites relevant studies on X").
+
+Rules:
+1. Items are phrased as "Does the response ...?". Decide on the content the response would need, not on the phrasing.
+2. An item does not need to state the answer to be checkable. "Does the response describe the mechanisms by which X happens?" or "Does the response list the main causes of X?" is checkable, because a document could describe those mechanisms or list those causes.
+3. If an item wraps content in wording about the answer's depth, organization or quality (for example "explore in depth how X affects Y", "clearly explain X", "begin by defining X", "provide a detailed summary of X"), ignore that wording and decide on what remains ("how X affects Y", "X", "the definition of X", "X"). If no subject matter remains at all, only form (for example "Is the response well organized?" or "Does the response give a comprehensive overview?"), the item is not checkable.
+4. Exception to rule 3: if, once the depth, organization or quality wording is removed, what remains restates the whole research question, the item is not checkable. For example, for the question "How does drought affect wheat yield?", the item "Does the response explore in depth how drought affects wheat yield?" is not checkable. This exception applies only to items that contain such wording, and only when what remains is the whole question. An item that covers one part of the question is checkable: for the question "How does drought affect wheat yield and grain quality?", the item "Does the response explain in detail how drought affects grain protein content?" is checkable.
+5. An item that names a specific work by its title, or by its authors and year, is checkable.
+6. An item that asks the response to cite, reference or refer to studies, papers or literature without naming a specific work (by title, or by authors and year) is not checkable, even when it states the finding those studies should show (for example "Does the response cite studies that found X?"). This rule covers only the verbs cite, reference and refer to. An item that asks the response to summarize, mention, include or report studies, trials or findings that show X is judged on X. "Reference" used to mean "mention" a specific thing (for example "reference the IARC classification of X") is judged on that thing.
+7. Decide from the question and the item text only. Do not consider whether the claim is true or whether a document saying it exists.
+
+Return one entry per item, in the order given, with its number, checkable true or false, and a reason of at most 20 words.

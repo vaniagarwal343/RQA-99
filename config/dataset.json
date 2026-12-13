@@ -1,0 +1,11 @@
+{
+  "source": "https://huggingface.co/datasets/realliyifei/ResearchQA",
+  "revision": "bf8a4cfef073ecfc0275c57acf8ca960e4dc79d6",
+  "revision_last_modified": "2025-11-26T21:43:21Z",
+  "split": "test",
+  "file": "data/test-00000-of-00001.parquet",
+  "local_path": "data/raw/test-00000-of-00001.parquet",
+  "sha256": "10838fd1c6228884392362dce0ad9a13e8b0dce796f01d61221c4ce2e989bce9",
+  "rows": 3750,
+  "downloaded": "2026-12-11"
+}

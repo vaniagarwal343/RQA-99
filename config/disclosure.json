@@ -1,0 +1,23 @@
+{
+ "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-100). TODO(user): write the reader-facing disclosure from these.",
+ "vendor_accounts": {
+  "exa": "credits given by the vendor",
+  "valyu": "credits given by the vendor",
+  "parallel": "credits given by the vendor",
+  "linkup": "credits given by the vendor",
+  "keenable": "free monthly quota",
+  "firecrawl": "free plan, with credits given by the vendor",
+  "serper": "free quota (page fetcher, not a vendor under test)"
+ },
+ "judges": {
+  "claude-opus-5-5": "run through the owner's Claude subscription (claude CLI)",
+  "gpt-6.1-terra": "run through the owner's ChatGPT login (codex CLI)"
+ },
+ "commercial_ties_check": {
+  "date": "2026-12-11",
+  "finding": "no direct supply, partnership or investment tie found between Anthropic or OpenAI and Exa, Valyu, Parallel, Linkup or Keenable",
+  "shared_investors": "e.g. Menlo Ventures (Anthropic investor) reportedly led Exa's December 2026 round; Spark Capital (Anthropic investor) and Khosla Ventures (OpenAI investor) back Parallel. Ruled not a commercial tie by the owner (protocol D04)",
+  "vendor_model_suppliers": "none of the five vendors' docs names Anthropic or OpenAI models in its search pipeline; Linkup (standard and deep depths) and Valyu (source router) mention unnamed third-party LLMs",
+  "firecrawl": "TODO: not yet checked for Firecrawl (the 2026-12-11 check covered the other five vendors)"
+ }
+}

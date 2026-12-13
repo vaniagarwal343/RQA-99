@@ -1,0 +1,5 @@
+{
+  "seed": 20261211,
+  "chosen": "2026-12-11, by the user, before any draw",
+  "derivation": "every seeded step derives from this value: per-domain shuffles, the domain that gets the 50th main question, the domain that gets the 8th pilot question, and the per-question API call order"
+}

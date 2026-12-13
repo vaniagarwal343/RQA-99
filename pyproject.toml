@@ -1,0 +1,22 @@
+[project]
+name = "rqa100"
+version = "0.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "httpx>=0.28",
+    "pyarrow>=18",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["rqa100*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
