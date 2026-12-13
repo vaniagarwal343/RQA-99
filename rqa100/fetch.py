@@ -20,6 +20,7 @@ RQA-100 D34 (after RQA-50's fetch failures):
 
 from __future__ import annotations
 
+import uuid
 import hashlib
 import json
 import re
@@ -169,7 +170,7 @@ def _fetch_one(url: str, *, client: httpx.Client, key: str, cache: Path = CACHE,
 
 def _save(path: Path, rec: dict) -> dict:
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
+    tmp = path.with_name(f"{path.name}.{uuid.uuid4().hex}.tmp")  # unique per writer: identical units may run at once
     tmp.write_text(json.dumps(rec, ensure_ascii=False))
     tmp.replace(path)
     return rec

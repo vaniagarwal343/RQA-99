@@ -12,6 +12,7 @@ are recorded, never dropped.
 
 from __future__ import annotations
 
+import uuid
 import argparse
 import json
 import random
@@ -61,7 +62,7 @@ def main() -> int:
                                    apis=apis, keys=keys, client=client)
                 rec.update(qid=qid, tag=args.tag, call_order=order)
                 path.parent.mkdir(parents=True, exist_ok=True)
-                tmp = path.with_suffix(".tmp")
+                tmp = path.with_name(f"{path.name}.{uuid.uuid4().hex}.tmp")  # unique per writer: identical units may run at once
                 tmp.write_text(json.dumps(rec, ensure_ascii=False))
                 tmp.replace(path)
                 n = len(clients.result_items(api, rec["response"])) if rec["ok"] else 0

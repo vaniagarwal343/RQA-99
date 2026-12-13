@@ -10,6 +10,7 @@ cached on disk, keyed by judge, model, prompt and inputs.
 
 from __future__ import annotations
 
+import uuid
 import hashlib
 import json
 import re
@@ -98,7 +99,7 @@ def _cached(path: Path, fn):
         return json.loads(path.read_text())
     rec = fn()
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
+    tmp = path.with_name(f"{path.name}.{uuid.uuid4().hex}.tmp")  # unique per writer: identical units may run at once
     tmp.write_text(json.dumps(rec, ensure_ascii=False))
     tmp.replace(path)
     return rec

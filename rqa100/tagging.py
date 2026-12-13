@@ -8,6 +8,7 @@ prompt change can never silently reuse old tags.
 
 from __future__ import annotations
 
+import uuid
 import hashlib
 import json
 from pathlib import Path
@@ -109,7 +110,7 @@ def tag_question(q: dict, cache_dir: Path, *, max_bad_outputs: int = 2) -> dict:
         "tags": tags,
     }
     cache_dir.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
+    tmp = path.with_name(f"{path.name}.{uuid.uuid4().hex}.tmp")  # unique per writer: identical units may run at once
     tmp.write_text(json.dumps(rec, indent=1, ensure_ascii=False))
     tmp.replace(path)
     return rec
