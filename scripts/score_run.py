@@ -36,14 +36,14 @@ def reported_cost(api: str, resp) -> tuple[float | None, str]:
         return (float(c) if c is not None else None), "reported"
     if api == "firecrawl":
         credits = resp.get("creditsUsed")
-        if credits is None or FIRECRAWL_USD_PER_CREDIT is None:
-            return None, "reported_credits"
-        return credits * FIRECRAWL_USD_PER_CREDIT, "reported_credits"
+        if credits is None:
+            return None, "none"
+        return credits * FIRECRAWL_USD_PER_CREDIT, "reported_credits_x_documented_rate"
     return None, "documented"
 
 
 DOCUMENTED = {"parallel": 0.005, "linkup": 0.005}
-FIRECRAWL_USD_PER_CREDIT = None   # protocol D37: free plan with vendor credits, no dollar rate; creditsUsed is reported instead
+FIRECRAWL_USD_PER_CREDIT = 19 / 5000   # protocol D37: Hobby plan list price, $19/month for 5,000 credits (pricing effective 2026-09-04)
 _STUDY_SIDE = ("credit", "quota", "billing", "payment", "api key", "api_key", "unauthorized", "insufficient")
 
 

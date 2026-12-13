@@ -157,7 +157,7 @@
    "latest_changelog_entry": "2026-12-11 Marketing Teardown skill (latest search entry 2026-12-09 Free search for Firecrawl Local)",
    "documented_defaults": "limit 10; sources ['web']; categories [] (no filter); country US; timeout 60000 ms; highlights true (query-relevant excerpts in description); scrapeOptions {} (no page scrape)",
    "blocklist_syntax": "excludeDomains: hostnames only, without protocol or path (added to the query as -site: operators); query maxLength 500",
-   "price": "2 credits per 10 results, rounded up; scraping adds 1 credit per page (not used). Dollars per credit depend on plan ($0.001-$0.005)",
+   "price": "2 credits per 10 results, rounded up; scraping adds 1 credit per page (not used). Plans (firecrawl.dev/pricing, effective 2026-09-04, read 2026-12-13): Free 1,000 credits/month; Hobby $19/month for 5,000; Standard $99 for 100,000; Growth $399 for 500,000; Scale $749 for 1,000,000. Study cost uses Hobby's $0.0038 per credit (protocol D37)",
    "live_check_2026_12_13": "HTTP 200, 10 results in data.web[] with url, title, description (~160-190 chars), position; creditsUsed 2 (data/checks/firecrawl-2026-12-13.json, validation-split question)"
   },
   "blocklist_note": "no exclusions sent (user decision 2026-12-13): excludeDomains takes hostnames only; the ResearchQA paper and pages are caught in processing step 2"
