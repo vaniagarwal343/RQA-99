@@ -1,5 +1,5 @@
 {
- "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-100). TODO(user): write the reader-facing disclosure from these.",
+ "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-100); the Firecrawl ties check was made on 2026-12-14. The reader-facing statement is in README.md.",
  "vendor_accounts": {
   "exa": "credits given by the vendor",
   "valyu": "credits given by the vendor",
@@ -7,7 +7,7 @@
   "linkup": "credits given by the vendor",
   "keenable": "free monthly quota",
   "firecrawl": "free plan, with credits given by the vendor",
-  "serper": "free quota (page fetcher, not a vendor under test)"
+  "serper": "free quota, topped up by the owner on 2026-12-14 (page fetcher, not a vendor under test)"
  },
  "judges": {
   "claude-opus-5-5": "run through the owner's Claude subscription (claude CLI)",
@@ -18,6 +18,16 @@
   "finding": "no direct supply, partnership or investment tie found between Anthropic or OpenAI and Exa, Valyu, Parallel, Linkup or Keenable",
   "shared_investors": "e.g. Menlo Ventures (Anthropic investor) reportedly led Exa's December 2026 round; Spark Capital (Anthropic investor) and Khosla Ventures (OpenAI investor) back Parallel. Ruled not a commercial tie by the owner (protocol D04)",
   "vendor_model_suppliers": "none of the five vendors' docs names Anthropic or OpenAI models in its search pipeline; Linkup (standard and deep depths) and Valyu (source router) mention unnamed third-party LLMs",
-  "firecrawl": "TODO: not yet checked for Firecrawl (the 2026-12-11 check covered the other five vendors)"
- }
+  "firecrawl": {
+   "date": "2026-12-14",
+   "finding": "no supply, partnership or investment tie found between Anthropic or OpenAI and Firecrawl. Investors: Series B (Sept 2026, $75M) led by Smash Capital with Altos Ventures, Nexus Venture Partners, Y Combinator, Freestyle, Offline Ventures; Series A (Aug 2025) led by Nexus with Y Combinator and Zapier. Firecrawl publishes an official connector in Anthropic's Claude connector directory (a listing, not a partnership), and integration guides for OpenAI and Anthropic models",
+   "sources": [
+    "https://seedtable.com/companies/firecrawl/funding-rounds",
+    "https://traded.co/vc/deal/firecrawl-raises-75-million-in-series-b-round-led-by-smash-capital/",
+    "https://claude.com/connectors/firecrawl",
+    "https://www.firecrawl.dev/integrations/openai"
+   ]
+  }
+ },
+ "operator": "the pipeline was written and run with Claude Code (Claude Opus 5.5), the same model as the main judge"
 }
