@@ -1,0 +1,43 @@
+config,domain,n_questions,FOUND_mean
+exa,Business & Economics,14,0.6122
+exa,Engineering,14,0.7181
+exa,Health Sciences & Medicine,13,0.7166
+exa,Humanities & Arts,14,0.649
+exa,Life & Earth Sciences,14,0.835
+exa,Physical & Theoretical Sciences,15,0.8516
+exa,Social Sciences,15,0.7203
+valyu,Business & Economics,14,0.0191
+valyu,Engineering,14,0.1339
+valyu,Health Sciences & Medicine,13,0.3839
+valyu,Humanities & Arts,14,0.2583
+valyu,Life & Earth Sciences,14,0.3486
+valyu,Physical & Theoretical Sciences,15,0.15
+valyu,Social Sciences,15,0.2117
+parallel,Business & Economics,14,0.6284
+parallel,Engineering,14,0.7925
+parallel,Health Sciences & Medicine,13,0.6948
+parallel,Humanities & Arts,14,0.6738
+parallel,Life & Earth Sciences,14,0.7595
+parallel,Physical & Theoretical Sciences,15,0.7972
+parallel,Social Sciences,15,0.7513
+linkup,Business & Economics,14,0.6747
+linkup,Engineering,14,0.6475
+linkup,Health Sciences & Medicine,13,0.5088
+linkup,Humanities & Arts,14,0.582
+linkup,Life & Earth Sciences,14,0.8159
+linkup,Physical & Theoretical Sciences,15,0.6671
+linkup,Social Sciences,15,0.6959
+keenable,Business & Economics,14,0.6756
+keenable,Engineering,14,0.7211
+keenable,Health Sciences & Medicine,13,0.578
+keenable,Humanities & Arts,14,0.6524
+keenable,Life & Earth Sciences,14,0.6919
+keenable,Physical & Theoretical Sciences,15,0.8405
+keenable,Social Sciences,15,0.6397
+firecrawl,Business & Economics,14,0.4923
+firecrawl,Engineering,14,0.5791
+firecrawl,Health Sciences & Medicine,13,0.3303
+firecrawl,Humanities & Arts,14,0.6422
+firecrawl,Life & Earth Sciences,14,0.5576
+firecrawl,Physical & Theoretical Sciences,15,0.7893
+firecrawl,Social Sciences,15,0.4748

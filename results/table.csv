@@ -1,0 +1,7 @@
+config,FOUND_mean,FOUND_ci_low,FOUND_ci_high,HANDED_OVER_mean,HANDED_OVER_ci_low,HANDED_OVER_ci_high,SURVEYS_KEPT_mean,SURVEYS_KEPT_ci_low,SURVEYS_KEPT_ci_high,failed_calls,results_returned_mean,kept_mean,distinct_papers_mean,chars_per_result_mean,latency_s_mean,latency_s_median,cost_per_call_usd,cost_source,credits_per_call_mean,fetch_failure_rate,share_questions_benchmark_page,share_questions_survey,removed_duplicate_per_list,removed_blocklist_leak_per_list,removed_question_verbatim_per_list,removed_survey_per_list
+exa,0.7303,0.6701,0.7886,0.7009,0.6444,0.7544,0.845,0.7982,0.8873,0,9.97,6.6,8.41,2559.9,3.78,0.756,0.007,reported,,0.0659,0.0,0.828,0.0,0.0,0.0,3.374
+valyu,0.2127,0.1545,0.2748,0.2801,0.219,0.3439,0.3138,0.2408,0.3913,0,4.27,2.48,3.33,5657.7,24.913,6.612,0.00147,reported,,0.0,0.0,0.515,0.939,0.0,0.0,0.848
+parallel,0.7295,0.6692,0.7869,0.6199,0.5641,0.6752,0.8631,0.8218,0.9014,0,9.98,6.01,4.04,1479.1,7.424,1.901,0.005,documented,,0.0833,0.0,0.909,0.404,0.0,0.0,3.566
+linkup,0.658,0.5877,0.7243,0.5521,0.4902,0.6103,0.8522,0.8114,0.8899,0,10.0,3.97,2.41,2054.0,2.298,1.765,0.005,documented,,0.1021,0.0,0.98,0.404,0.0,0.0,5.626
+keenable,0.6878,0.6198,0.7503,0.6716,0.6044,0.7342,0.8237,0.7732,0.8682,0,10.0,5.62,4.8,3039.6,1.624,0.912,0.004,reported,,0.0706,0.0,0.848,1.414,0.0,0.0,2.97
+firecrawl,0.5561,0.4857,0.6269,0.1483,0.1095,0.1901,0.788,0.7327,0.8389,0,10.0,4.21,2.03,488.1,10.353,6.066,0.0076,reported_credits_x_documented_rate,2.0,0.067,0.0,0.98,0.051,0.0,0.0,5.737

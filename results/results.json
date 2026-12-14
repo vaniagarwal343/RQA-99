@@ -1,0 +1,348 @@
+{
+ "tag": "main",
+ "set": "main",
+ "n_questions": 99,
+ "dropped_questions": [
+  "174539437530235575-s4"
+ ],
+ "configs": {
+  "exa": {
+   "FOUND": {
+    "mean": 0.7303,
+    "ci_low": 0.6701,
+    "ci_high": 0.7886
+   },
+   "HANDED_OVER": {
+    "mean": 0.7009,
+    "ci_low": 0.6444,
+    "ci_high": 0.7544
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.845,
+    "ci_low": 0.7982,
+    "ci_high": 0.8873
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 9.97,
+   "kept_mean": 6.6,
+   "removed_per_list_mean": {
+    "duplicate": 0.0,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 3.374
+   },
+   "distinct_papers_mean": 8.41,
+   "chars_per_result_mean": 2559.9,
+   "latency_s_mean": 3.78,
+   "latency_s_median": 0.756,
+   "cost_per_call_usd": 0.007,
+   "cost_source": "reported",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0659,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.828
+  },
+  "valyu": {
+   "FOUND": {
+    "mean": 0.2127,
+    "ci_low": 0.1545,
+    "ci_high": 0.2748
+   },
+   "HANDED_OVER": {
+    "mean": 0.2801,
+    "ci_low": 0.219,
+    "ci_high": 0.3439
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.3138,
+    "ci_low": 0.2408,
+    "ci_high": 0.3913
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 4.27,
+   "kept_mean": 2.48,
+   "removed_per_list_mean": {
+    "duplicate": 0.939,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 0.848
+   },
+   "distinct_papers_mean": 3.33,
+   "chars_per_result_mean": 5657.7,
+   "latency_s_mean": 24.913,
+   "latency_s_median": 6.612,
+   "cost_per_call_usd": 0.00147,
+   "cost_source": "reported",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.515
+  },
+  "parallel": {
+   "FOUND": {
+    "mean": 0.7295,
+    "ci_low": 0.6692,
+    "ci_high": 0.7869
+   },
+   "HANDED_OVER": {
+    "mean": 0.6199,
+    "ci_low": 0.5641,
+    "ci_high": 0.6752
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8631,
+    "ci_low": 0.8218,
+    "ci_high": 0.9014
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 9.98,
+   "kept_mean": 6.01,
+   "removed_per_list_mean": {
+    "duplicate": 0.404,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 3.566
+   },
+   "distinct_papers_mean": 4.04,
+   "chars_per_result_mean": 1479.1,
+   "latency_s_mean": 7.424,
+   "latency_s_median": 1.901,
+   "cost_per_call_usd": 0.005,
+   "cost_source": "documented",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0833,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.909
+  },
+  "linkup": {
+   "FOUND": {
+    "mean": 0.658,
+    "ci_low": 0.5877,
+    "ci_high": 0.7243
+   },
+   "HANDED_OVER": {
+    "mean": 0.5521,
+    "ci_low": 0.4902,
+    "ci_high": 0.6103
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8522,
+    "ci_low": 0.8114,
+    "ci_high": 0.8899
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 3.97,
+   "removed_per_list_mean": {
+    "duplicate": 0.404,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 5.626
+   },
+   "distinct_papers_mean": 2.41,
+   "chars_per_result_mean": 2054.0,
+   "latency_s_mean": 2.298,
+   "latency_s_median": 1.765,
+   "cost_per_call_usd": 0.005,
+   "cost_source": "documented",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.1021,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.98
+  },
+  "keenable": {
+   "FOUND": {
+    "mean": 0.6878,
+    "ci_low": 0.6198,
+    "ci_high": 0.7503
+   },
+   "HANDED_OVER": {
+    "mean": 0.6716,
+    "ci_low": 0.6044,
+    "ci_high": 0.7342
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8237,
+    "ci_low": 0.7732,
+    "ci_high": 0.8682
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 5.62,
+   "removed_per_list_mean": {
+    "duplicate": 1.414,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 2.97
+   },
+   "distinct_papers_mean": 4.8,
+   "chars_per_result_mean": 3039.6,
+   "latency_s_mean": 1.624,
+   "latency_s_median": 0.912,
+   "cost_per_call_usd": 0.004,
+   "cost_source": "reported",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0706,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.848
+  },
+  "firecrawl": {
+   "FOUND": {
+    "mean": 0.5561,
+    "ci_low": 0.4857,
+    "ci_high": 0.6269
+   },
+   "HANDED_OVER": {
+    "mean": 0.1483,
+    "ci_low": 0.1095,
+    "ci_high": 0.1901
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.788,
+    "ci_low": 0.7327,
+    "ci_high": 0.8389
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 4.21,
+   "removed_per_list_mean": {
+    "duplicate": 0.051,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 5.737
+   },
+   "distinct_papers_mean": 2.03,
+   "chars_per_result_mean": 488.1,
+   "latency_s_mean": 10.353,
+   "latency_s_median": 6.066,
+   "cost_per_call_usd": 0.0076,
+   "cost_source": "reported_credits_x_documented_rate",
+   "credits_per_call_mean": 2.0,
+   "fetch_failure_rate": 0.067,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.98
+  }
+ },
+ "pairwise_FOUND": [
+  {
+   "a": "exa",
+   "b": "firecrawl",
+   "diff_mean": 0.17417027417027417,
+   "ci_low": 0.10447330447330448,
+   "ci_high": 0.24214766714766714,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "exa",
+   "b": "keenable",
+   "diff_mean": 0.042472342472342474,
+   "ci_low": -0.00827320827320828,
+   "ci_high": 0.09016354016354015,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa",
+   "b": "linkup",
+   "diff_mean": 0.07227032227032226,
+   "ci_low": 0.016486291486291483,
+   "ci_high": 0.13047138047138046,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "exa",
+   "b": "parallel",
+   "diff_mean": 0.0007696007696007679,
+   "ci_low": -0.05187590187590188,
+   "ci_high": 0.05398027898027898,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa",
+   "b": "valyu",
+   "diff_mean": 0.5175685425685426,
+   "ci_low": 0.4433982683982684,
+   "ci_high": 0.5899110149110149,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "keenable",
+   "diff_mean": -0.1316979316979317,
+   "ci_low": -0.18905723905723906,
+   "ci_high": -0.07842712842712843,
+   "verdict": "keenable higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "linkup",
+   "diff_mean": -0.10189995189995191,
+   "ci_low": -0.17392977392977393,
+   "ci_high": -0.029834054834054834,
+   "verdict": "linkup higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "parallel",
+   "diff_mean": -0.17340067340067342,
+   "ci_low": -0.2349086099086099,
+   "ci_high": -0.11356421356421358,
+   "verdict": "parallel higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "valyu",
+   "diff_mean": 0.3433982683982684,
+   "ci_low": 0.25881433381433383,
+   "ci_high": 0.42676767676767674,
+   "verdict": "firecrawl higher"
+  },
+  {
+   "a": "keenable",
+   "b": "linkup",
+   "diff_mean": 0.0297979797979798,
+   "ci_low": -0.027164502164502162,
+   "ci_high": 0.0865921115921116,
+   "verdict": "tie"
+  },
+  {
+   "a": "keenable",
+   "b": "parallel",
+   "diff_mean": -0.0417027417027417,
+   "ci_low": -0.08763828763828763,
+   "ci_high": 0.006854256854256859,
+   "verdict": "tie"
+  },
+  {
+   "a": "keenable",
+   "b": "valyu",
+   "diff_mean": 0.4750962000962001,
+   "ci_low": 0.3972703222703222,
+   "ci_high": 0.5527657527657528,
+   "verdict": "keenable higher"
+  },
+  {
+   "a": "linkup",
+   "b": "parallel",
+   "diff_mean": -0.0715007215007215,
+   "ci_low": -0.11952861952861954,
+   "ci_high": -0.023977873977873976,
+   "verdict": "parallel higher"
+  },
+  {
+   "a": "linkup",
+   "b": "valyu",
+   "diff_mean": 0.4452982202982203,
+   "ci_low": 0.3662698412698413,
+   "ci_high": 0.5231721981721982,
+   "verdict": "linkup higher"
+  },
+  {
+   "a": "parallel",
+   "b": "valyu",
+   "diff_mean": 0.5167989417989418,
+   "ci_low": 0.4450817700817701,
+   "ci_high": 0.5895141895141895,
+   "verdict": "parallel higher"
+  }
+ ]
+}

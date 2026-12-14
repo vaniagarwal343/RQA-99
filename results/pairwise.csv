@@ -1,0 +1,16 @@
+a,b,diff_mean,ci_low,ci_high,verdict
+exa,firecrawl,0.1742,0.1045,0.2421,exa higher
+exa,keenable,0.0425,-0.0083,0.0902,tie
+exa,linkup,0.0723,0.0165,0.1305,exa higher
+exa,parallel,0.0008,-0.0519,0.054,tie
+exa,valyu,0.5176,0.4434,0.5899,exa higher
+firecrawl,keenable,-0.1317,-0.1891,-0.0784,keenable higher
+firecrawl,linkup,-0.1019,-0.1739,-0.0298,linkup higher
+firecrawl,parallel,-0.1734,-0.2349,-0.1136,parallel higher
+firecrawl,valyu,0.3434,0.2588,0.4268,firecrawl higher
+keenable,linkup,0.0298,-0.0272,0.0866,tie
+keenable,parallel,-0.0417,-0.0876,0.0069,tie
+keenable,valyu,0.4751,0.3973,0.5528,keenable higher
+linkup,parallel,-0.0715,-0.1195,-0.024,parallel higher
+linkup,valyu,0.4453,0.3663,0.5232,linkup higher
+parallel,valyu,0.5168,0.4451,0.5895,parallel higher
