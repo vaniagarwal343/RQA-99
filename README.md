@@ -8,7 +8,12 @@ An agent answering a research question relies on what its search API hands back.
 
 - **Questions:** 100 questions drawn with a fixed seed from the ResearchQA test split, 14 or 15 per domain across 7 domains. One question was dropped before judging (amendment 2), so 99 are scored.
 - **Rubrics:** each question comes with ResearchQA's expert-style rubric. Rubric items that a document could support are tagged checkable. A question needs at least 4 checkable items to be drawn; the median is 7.
-- **APIs:** Exa, Valyu, Parallel, Linkup, Keenable and Firecrawl. Each is sent the raw question once, at its default settings. The one exception is Exa, which is asked for highlights, since by default it returns no text (D10).
+- **APIs:** Exa, Valyu, Parallel, Linkup, Keenable and Firecrawl. Each is sent the raw question once. The exact request for each is in `config/apis.json`. Three settings depart from the defaults:
+  - Exa is asked for highlights, since by default it returns no text (D10).
+  - Exa is limited to publications (`category: "publication"`).
+  - Valyu is limited to academic sources (`included_sources: ["academic"]`).
+
+  Everything else is left at the defaults. This includes Firecrawl, which was not given its `research` category. Linkup's `depth: "fast"` has no default (D15).
 - **Fetching:** every returned page is fetched through Serper's scrape endpoint.
 - **Judging:** a judge model decides, item by item, whether a document supports the item, and it must quote the passage. The main judge is Claude Opus 5.5. A second judge, GPT-6.1-terra through Codex, re-judges a seeded 10% sample.
 - **Exclusions:** literature reviews and other summaries of existing work are set aside for the headline score. The ResearchQA paper and pages that copy the question are removed.
@@ -31,12 +36,13 @@ The study measures retrieval coverage for research questions. It does not measur
 - **Confidence intervals:** each score has a 95% bootstrap interval, resampling questions.
 - **Pairwise verdicts:** for every pair of APIs, the FOUND difference has a paired bootstrap interval. "Tie" means the interval includes zero. Read the ranking from these verdicts rather than from the raw order.
 - **Short API text lowers HANDED_OVER by design.** Firecrawl's default results carry a description of about 160–190 characters. That is why its HANDED_OVER is 0.15 while its FOUND is 0.56 (D35).
-- **Valyu returns 5 results by default**, the others 10, and every API was left at its defaults (D11).
+- **Valyu returns 5 results by default** and the others 10. Result counts were left at the defaults (D11).
 - **Cost per call** is what the API reported, or its documented list price. Firecrawl is priced at its Hobby plan rate, $0.0038 per credit (D37).
 - **Unreadable pages:** about 7% of pages could not be fetched (site errors, missing pages, PDFs, login walls). They count as unreadable for every API alike. Rates by API are in `results.json`.
 
 **Caveats:**
 - **The judges are language models.** They agree on 89.5% of point judgments (kappa 0.75). Claude says "supported" more often than Codex: 1,549 against 1,207 supported points on the shared sample. A judge's quote is found in the document about 97–98% of the time. Both tables are in `RESULTS.md`.
+- **Not every API was pointed at research.** Exa and Valyu were limited to academic content, and the other four searched the whole web. Firecrawl's results are mostly general web pages: 21% are papers, against 84% for Exa. The filter that sets aside reviews and summaries removes 5.7 of its 10 results on average. So part of its lower FOUND reflects this difference in settings rather than search quality alone. Both filters were carried over from RQA-50's settings and were frozen before the run, but they were never recorded as decisions in the protocol.
 - **One run, one moment.** Searches ran on 2026-12-13. Search APIs change often, and a rerun on a later date may differ.
 - **Changes after the freeze.** Three changes were made after the freeze, all before the owner saw any score. They are in `AMENDMENTS.md`: a one-time re-run of failed search calls, one question dropped after judge refusals, and page fetches re-run after the fetcher ran out of credits.
 
