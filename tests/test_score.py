@@ -67,3 +67,14 @@ def test_study_side_failures_are_recognized():
     assert not m.study_side({"status": 503, "error": "HTTP 503: service unavailable"})
     assert not m.study_side({"status": 429, "error": "HTTP 429: too many requests"})
     assert not m.study_side({"status": None, "error": "ReadTimeout"})
+
+
+def test_fetch_out_of_credits_blocks_scoring():
+    import importlib.util
+    from rqa100.data import ROOT
+    spec = importlib.util.spec_from_file_location("score_run", ROOT / "scripts" / "score_run.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    bad = {"url": "u1", "fetch": {"ok": False, "status": 400, "error_body": {"message": "Not enough credits", "statusCode": 400}}}
+    pdf = {"url": "u2", "fetch": {"ok": False, "status": 400, "error_body": {"message": "Text extraction from PDF is not fully supported yet."}}}
+    ok = {"url": "u3", "fetch": {"ok": True, "status": 200}}
+    assert m.fetch_study_side({("q", "a"): {"docs": [bad, pdf, ok]}}) == ["u1"]

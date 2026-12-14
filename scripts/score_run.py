@@ -55,6 +55,17 @@ def study_side(rec: dict) -> bool:
     return rec.get("status") in (400, 403, 429) and any(w in text for w in _STUDY_SIDE)
 
 
+def fetch_study_side(processed: dict) -> list[str]:
+    """Page fetches that failed because the study's fetcher account ran out (amendment 3): fix and re-run, never score."""
+    out = []
+    for rec in processed.values():
+        for d in rec.get("docs", []):
+            f = d.get("fetch") or {}
+            if not f.get("ok") and study_side({"status": f.get("status"), "error": json.dumps(f.get("error_body") or "")}):
+                out.append(d["url"])
+    return out
+
+
 def write_csv(path: Path, rows: list[dict]) -> None:
     if not rows:
         path.write_text("")
@@ -87,6 +98,10 @@ def main() -> int:
     tags = json.loads((CONFIG / "rubric_tags.json").read_text())
     n_items = {q: sum(t["checkable"] for t in tags[q]["tags"]) for q in qids}
     processed = pipeline.load_processed(args.tag)
+    short = fetch_study_side(processed)   # amendment 3
+    if short:
+        sys.exit(f"{len(short)} page fetches failed on the study's side (fetcher credits): clear them and re-process first, e.g. "
+                 + ", ".join(short[:5]))
     raw = {(r["qid"], r["api"]): r for r in raw_all}
 
     jpath = pipeline.RUNS / args.tag / "judgments" / "claude.jsonl"
