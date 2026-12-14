@@ -71,10 +71,20 @@ def processed_path(tag: str, qid: str, api: str) -> Path:
     return RUNS / tag / "processed" / qid / f"{api}.json"
 
 
+def dropped(tag: str) -> set[str]:
+    """Main-run questions dropped for every API (amendment 2): never judged or scored."""
+    if tag != "main":
+        return set()
+    return {x["id"] for x in json.loads((CONFIG / "dropped_main.json").read_text())["questions"]}
+
+
 def load_processed(tag: str) -> dict[tuple[str, str], dict]:
     out = {}
+    skip = dropped(tag)
     for path in sorted((RUNS / tag / "processed").glob("*/*.json")):
         rec = json.loads(path.read_text())
+        if rec["qid"] in skip:
+            continue
         out[(rec["qid"], rec["api"])] = rec
     return out
 

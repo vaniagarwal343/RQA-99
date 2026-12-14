@@ -1,0 +1,6 @@
+{
+ "_doc": "Main-run questions dropped for all six APIs after the searches (amendment 2): never judged or scored. Each was named by the study owner; there is no general rule.",
+ "questions": [
+  {"id": "174539437530235575-s4", "general_domain": "Health Sciences & Medicine", "date": "2026-12-14", "reason": "Opus 5.5's safety filter refused support judgments for documents of this question (polyclonal antibodies for detecting aconitine and benzoylmesaconitine); dropped by the owner's decision before any score was seen"}
+ ]
+}

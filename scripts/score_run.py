@@ -77,7 +77,8 @@ def main() -> int:
     meta = json.loads((pipeline.RUNS / args.tag / "run_meta.json").read_text())
     qset = json.loads((CONFIG / "questions.json").read_text())[meta["set"]]
     domain = {x["id"]: x["general_domain"] for x in qset}
-    qids = [q for q in meta["questions"]][: args.first or None]
+    gone = pipeline.dropped(args.tag)   # amendment 2
+    qids = [q for q in meta["questions"] if q not in gone][: args.first or None]
     raw_all = list(pipeline.raw_records(args.tag))
     ours = [r for r in raw_all if not r["ok"] and study_side(r)]
     if ours:
@@ -135,7 +136,7 @@ def main() -> int:
                     flags.append({"qid": q, "api": api, "key": key, "url": d["url"], "items_supported": len(items),
                                   "n_items": n_items[q], "share": round(len(items) / n_items[q], 3)})
 
-    table, results = [], {"tag": args.tag, "set": meta["set"], "n_questions": len(qids), "configs": {}}
+    table, results = [], {"tag": args.tag, "set": meta["set"], "n_questions": len(qids), "dropped_questions": sorted(gone), "configs": {}}
     for api in APIS:
         rows = [r for r in per_q if r["api"] == api]
         entry = {}

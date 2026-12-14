@@ -115,3 +115,9 @@ def test_judge_plus_keyword_records_all_reasons():
     ctx = process.Context(**{**CTX.__dict__, "survey_judge": lambda d: {"summary": True, "reason": "review"}})
     out = process.process_list("exa", Q, {"results": [{"url": "https://example.org/a-review-page", "highlights": ["x"]}]}, ctx)
     assert out["docs"][0]["removed"] == "survey" and out["docs"][0]["survey_reasons"] == ["title_keyword", "judge_summary"]
+
+
+def test_dropped_questions_only_apply_to_main():
+    from rqa100 import pipeline
+    assert pipeline.dropped("pilot") == set()
+    assert pipeline.dropped("main") == {"174539437530235575-s4"}
