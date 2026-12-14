@@ -1,3 +1,5 @@
+**Settings note.** All six APIs were called on their normal search endpoint with the raw question. Exa (`category: "publication"`) and Valyu (`included_sources: ["academic"]`) ran with their research filters on. Parallel, Linkup, Keenable and Firecrawl searched the whole web at their defaults. Firecrawl offers a research filter (`categories: ["research"]`) that was not used. Compare Firecrawl with Parallel, Linkup and Keenable, not with Exa and Valyu. Exact requests are in `config/apis.json`.
+
 | config | FOUND | 95% CI | HANDED_OVER | 95% CI | SURVEYS_KEPT | 95% CI |
 |---|---:|---|---:|---|---:|---|
 | exa | 0.730 | 0.670–0.789 | 0.701 | 0.644–0.754 | 0.845 | 0.798–0.887 |

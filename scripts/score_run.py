@@ -22,6 +22,7 @@ from rqa99.data import CONFIG, ROOT
 
 APIS = ["exa", "valyu", "parallel", "linkup", "keenable", "firecrawl"]
 FLAG_SHARE = 0.60
+SETTINGS_NOTE = ('**Settings note.** All six APIs were called on their normal search endpoint with the raw question. Exa (`category: "publication"`) and Valyu (`included_sources: ["academic"]`) ran with their research filters on. Parallel, Linkup, Keenable and Firecrawl searched the whole web at their defaults. Firecrawl offers a research filter (`categories: ["research"]`) that was not used. Compare Firecrawl with Parallel, Linkup and Keenable, not with Exa and Valyu. Exact requests are in `config/apis.json`.')   # presentation only; changes no score
 
 
 def reported_cost(api: str, resp) -> tuple[float | None, str]:
@@ -211,7 +212,7 @@ def main() -> int:
                                             "supported": pt["supported"], "quote": pt["quote"],
                                             "claimed": pt["claimed"], "quote_mismatch": pt["quote_mismatch"]},
                                            ensure_ascii=False) + "\n")
-    md = ["| config | FOUND | 95% CI | HANDED_OVER | 95% CI | SURVEYS_KEPT | 95% CI |", "|---|---:|---|---:|---|---:|---|"]
+    md = [SETTINGS_NOTE, "", "| config | FOUND | 95% CI | HANDED_OVER | 95% CI | SURVEYS_KEPT | 95% CI |", "|---|---:|---|---:|---|---:|---|"]
     for api in APIS:
         e = results["configs"][api]
         md.append(f"| {api} | " + " | ".join(f"{e[k]['mean']:.3f} | {e[k]['ci_low']:.3f}–{e[k]['ci_high']:.3f}"

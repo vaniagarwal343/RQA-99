@@ -52,7 +52,7 @@ The study measures retrieval coverage for research questions. It does not measur
 
 **Vendor accounts:**
 - Exa, Valyu, Parallel and Linkup: credits given by the vendor.
-- Firecrawl: free plan, with credits given by the vendor.
+- Firecrawl: added to the study at Firecrawl's request (2026-12-13), on a free plan with credits Firecrawl provided.
 - Keenable: its free monthly quota.
 - Serper, the page fetcher and not a vendor under test: its free quota, topped up by the owner during the run.
 
