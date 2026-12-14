@@ -1,4 +1,4 @@
-from rqa100 import score
+from rqa99 import score
 
 
 def th(t):
@@ -49,8 +49,8 @@ def test_pairwise_verdicts():
 
 def test_judge_settings_match_frozen_record():
     import json
-    from rqa100 import claude_cli, codex_cli, judge
-    from rqa100.data import CONFIG
+    from rqa99 import claude_cli, codex_cli, judge
+    from rqa99.data import CONFIG
     j = json.loads((CONFIG / "judges.json").read_text())
     assert (claude_cli.MODEL, claude_cli.EFFORT) == (j["main"]["model"], j["main"]["effort"])
     assert (codex_cli.MODEL, codex_cli.EFFORT) == (j["second"]["model"], j["second"]["effort"])
@@ -59,7 +59,7 @@ def test_judge_settings_match_frozen_record():
 
 def test_study_side_failures_are_recognized():
     import importlib.util
-    from rqa100.data import ROOT
+    from rqa99.data import ROOT
     spec = importlib.util.spec_from_file_location("score_run", ROOT / "scripts" / "score_run.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     assert m.study_side({"status": 401, "error": "HTTP 401: bad key"})
@@ -71,7 +71,7 @@ def test_study_side_failures_are_recognized():
 
 def test_fetch_out_of_credits_blocks_scoring():
     import importlib.util
-    from rqa100.data import ROOT
+    from rqa99.data import ROOT
     spec = importlib.util.spec_from_file_location("score_run", ROOT / "scripts" / "score_run.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     bad = {"url": "u1", "fetch": {"ok": False, "status": 400, "error_body": {"message": "Not enough credits", "statusCode": 400}}}

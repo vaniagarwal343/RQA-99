@@ -12,7 +12,7 @@
    SURVEYS_KEPT): removed when the survey judge says it mainly summarizes
    prior work. The OpenAlex type (review/reference-entry) and a survey word
    in the title are recorded but never remove a document on their own
-   (RQA-100 D33: in RQA-50 all 20 removals on those alone were original
+   (RQA-99 D33: in RQA-50 all 20 removals on those alone were original
    research, e.g. analyses of "Demographic and Health Survey" data)
 6. no backfill; every removal kept with its reason
 The heavy lifting (fetch, OpenAlex, survey judge) comes in through `ctx`.

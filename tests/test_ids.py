@@ -1,6 +1,6 @@
 import pytest
 
-from rqa100 import ids
+from rqa99 import ids
 
 
 @pytest.mark.parametrize("url,expected", [

@@ -86,7 +86,7 @@ def judge_home() -> str:
 def _make_home() -> str:
     global _HOME
     if _HOME is None:
-        _HOME = tempfile.mkdtemp(prefix="rqa100-codexhome-")
+        _HOME = tempfile.mkdtemp(prefix="rqa99-codexhome-")
         os.chmod(_HOME, 0o700)
         src = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex") / "auth.json"
         os.symlink(src, Path(_HOME) / "auth.json")
@@ -137,7 +137,7 @@ def call(system: str, prompt: str, schema: dict | None = None, *, model: str = M
         started = datetime.now(timezone.utc).isoformat()
         t0 = time.monotonic()
         try:
-            with tempfile.TemporaryDirectory(prefix="rqa100-codex-") as d:
+            with tempfile.TemporaryDirectory(prefix="rqa99-codex-") as d:
                 work = Path(d) / "work"
                 work.mkdir()
                 schema_path = None

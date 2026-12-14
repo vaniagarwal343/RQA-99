@@ -10,7 +10,7 @@ Exactly the returned URL is fetched (Serper follows redirects; no other links),
 once, cached on disk. A page that cannot be read is a failure with a reason
 ("unverifiable"), never an empty document.
 
-RQA-100 D34 (after RQA-50's fetch failures):
+RQA-99 D34 (after RQA-50's fetch failures):
 - a doi.org / dx.doi.org URL that Serper cannot read is resolved through the
   DOI handle API (the redirect target, as D20 allows) and the landing page is
   scraped instead; both attempts are recorded

@@ -8,8 +8,8 @@ import random
 import statistics
 from collections import Counter, defaultdict
 
-from rqa100 import blocklist, clients, pipeline
-from rqa100.data import CONFIG, load_test
+from rqa99 import blocklist, clients, pipeline
+from rqa99.data import CONFIG, load_test
 
 APIS = ["exa", "valyu", "parallel", "linkup", "keenable", "firecrawl"]
 SEED = json.loads((CONFIG / "seed.json").read_text())["seed"]

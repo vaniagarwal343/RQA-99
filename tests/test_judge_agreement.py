@@ -2,7 +2,7 @@ import importlib.util
 
 import pytest
 
-from rqa100.data import ROOT
+from rqa99.data import ROOT
 
 _spec = importlib.util.spec_from_file_location("judge_agreement", ROOT / "scripts" / "judge_agreement.py")
 ja = importlib.util.module_from_spec(_spec)

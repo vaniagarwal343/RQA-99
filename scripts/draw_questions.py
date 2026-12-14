@@ -1,4 +1,4 @@
-"""Draw the RQA-100 questions, excluding RQA-50's 58 (tags each walked question on demand).
+"""Draw the RQA-99 questions, excluding RQA-50's 58 (tags each walked question on demand).
 
 Writes config/questions.json and config/rubric_tags.json. Re-running reuses
 the tag cache (data/cache/tags), so the draw is reproducible from it.
@@ -11,8 +11,8 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from rqa100 import claude_cli, draw, tagging
-from rqa100.data import CONFIG, ROOT, load_test
+from rqa99 import claude_cli, draw, tagging
+from rqa99.data import CONFIG, ROOT, load_test
 
 CACHE = ROOT / "data" / "cache" / "tags"
 

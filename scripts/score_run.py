@@ -17,8 +17,8 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-from rqa100 import pipeline, score
-from rqa100.data import CONFIG, ROOT
+from rqa99 import pipeline, score
+from rqa99.data import CONFIG, ROOT
 
 APIS = ["exa", "valyu", "parallel", "linkup", "keenable", "firecrawl"]
 FLAG_SHARE = 0.60

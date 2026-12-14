@@ -16,8 +16,8 @@ import sys
 import time
 from pathlib import Path
 
-from rqa100 import blocklist, clients
-from rqa100.data import ROOT, load_valid
+from rqa99 import blocklist, clients
+from rqa99.data import ROOT, load_valid
 
 OUT = ROOT / "data" / "checks" / f"clients-{time.strftime('%Y-%m-%d')}.jsonl"
 BL = clients.load_blocklist()

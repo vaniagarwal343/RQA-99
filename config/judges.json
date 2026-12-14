@@ -20,7 +20,7 @@
    "support, a seeded random 10% of main-run judgment units"
   ]
  },
- "isolation": "see protocol D03 and rqa100/claude_cli.py, rqa100/codex_cli.py",
+ "isolation": "see protocol D03 and rqa99/claude_cli.py, rqa99/codex_cli.py",
  "quote_check": "a yes counts only if its quote is an exact substring of the text judged, after collapsing whitespace",
  "chunking": {
   "chunk_chars": 200000,

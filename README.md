@@ -1,10 +1,12 @@
-# RQA-100
+# RQA-99
 
-A rerun of RQA-50 with 100 new ResearchQA questions (none of RQA-50's 58 main and pilot questions) and a sixth API, Firecrawl's search endpoint. The method is RQA-50's unless config/protocol.json (D31 on) or AMENDMENTS.md says otherwise.
+A rerun of RQA-50 with new ResearchQA questions and a sixth API, Firecrawl's search endpoint. None of RQA-50's 58 main and pilot questions were reused. 100 questions were drawn and 99 scored; one was dropped before judging (amendment 2). The method is RQA-50's unless config/protocol.json (D31 on) or AMENDMENTS.md says otherwise.
+
+The study was named RQA-100 until 2026-12-14, and the protocol and amendments use that name.
 
 ## What it measures
 
-An agent answering a research question relies on what its search API hands back. RQA-100 asks: of the points an expert would expect in an answer, how many can be backed by the documents a search API returns?
+An agent answering a research question relies on what its search API hands back. RQA-99 asks: of the points an expert would expect in an answer, how many can be backed by the documents a search API returns?
 
 - **Questions:** 100 questions drawn with a fixed seed from the ResearchQA test split, 14 or 15 per domain across 7 domains. One question was dropped before judging (amendment 2), so 99 are scored.
 - **Rubrics:** each question comes with ResearchQA's expert-style rubric. Rubric items that a document could support are tagged checkable. A question needs at least 4 checkable items to be drawn; the median is 7.
@@ -70,7 +72,7 @@ The study measures retrieval coverage for research questions. It does not measur
 
 - config/: seed, dataset pin, RQA-50 exclusions, skipped and dropped questions, question draw and rubric tags, API request templates, blocklist, judges, protocol decisions, disclosure facts
 - prompts/: tagging, survey and support judge prompts
-- rqa100/: clients, processing, fetcher, judges, scoring
+- rqa99/: clients, processing, fetcher, judges, scoring
 - scripts/: check_clients, draw_questions, run_search, process_run, judge_run, score_run, judge_agreement, pilot_report, stop1_report
 - results/: outputs of the main run
 - data/runs/main/: raw search responses of the main run (one file per question and API, with failed first attempts in first_attempts/) and run_meta.json

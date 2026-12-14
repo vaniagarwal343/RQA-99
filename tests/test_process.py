@@ -2,7 +2,7 @@ import json
 
 import httpx
 
-from rqa100 import clients, openalex, process
+from rqa99 import clients, openalex, process
 
 Q = "How does cadmium exposure affect placental nutrient transfer, and what implications does this have for fetal development?"
 BODY = "Cadmium accumulates in the placenta and binds metallothionein, reducing zinc transfer to the fetus. " * 10
@@ -118,6 +118,6 @@ def test_judge_plus_keyword_records_all_reasons():
 
 
 def test_dropped_questions_only_apply_to_main():
-    from rqa100 import pipeline
+    from rqa99 import pipeline
     assert pipeline.dropped("pilot") == set()
     assert pipeline.dropped("main") == {"174539437530235575-s4"}

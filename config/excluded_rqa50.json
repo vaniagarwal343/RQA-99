@@ -1,5 +1,5 @@
 {
- "_doc": "Questions used by RQA-50 (main 50 + pilot 8). RQA-100 never draws them: they are removed from each domain's seeded order before the walk, so the draw continues RQA-50's walk past them.",
+ "_doc": "Questions used by RQA-50 (main 50 + pilot 8). RQA-99 never draws them: they are removed from each domain's seeded order before the walk, so the draw continues RQA-50's walk past them.",
  "source": "RQA-50 config/questions.json at commit e91105a",
  "ids": [
   "17442129413340-s1",

@@ -1,5 +1,5 @@
 {
- "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-100); the Firecrawl ties check was made on 2026-12-14. The reader-facing statement is in README.md.",
+ "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-99); the Firecrawl ties check was made on 2026-12-14. The reader-facing statement is in README.md.",
  "vendor_accounts": {
   "exa": "credits given by the vendor",
   "valyu": "credits given by the vendor",

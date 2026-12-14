@@ -1,5 +1,5 @@
 """Judge agreement and quote-match for a judged run. Reporting only (added in
-RQA-50 as its amendment 2; part of RQA-100's code from the start): reads the
+RQA-50 as its amendment 2; part of RQA-99's code from the start): reads the
 judgments already made and changes no judgment or score.
 
   judge_agreement.py --tag main --out results
@@ -21,8 +21,8 @@ import json
 import sys
 from pathlib import Path
 
-from rqa100 import pipeline
-from rqa100.data import ROOT
+from rqa99 import pipeline
+from rqa99.data import ROOT
 
 MAIN = "claude.jsonl"
 SECOND = ("codex.jsonl", "codex-sample.jsonl")

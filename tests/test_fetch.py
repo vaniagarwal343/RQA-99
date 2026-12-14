@@ -2,7 +2,7 @@ import json
 
 import httpx
 
-from rqa100 import fetch
+from rqa99 import fetch
 
 LONG = "Abstract\n" + "Interleukin-6 levels were elevated in long COVID patients. " * 20
 

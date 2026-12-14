@@ -22,9 +22,9 @@ import time
 
 import httpx
 
-from rqa100 import clients
-from rqa100.data import CONFIG, ROOT, load_test
-from rqa100.keys import load_keys
+from rqa99 import clients
+from rqa99.data import CONFIG, ROOT, load_test
+from rqa99.keys import load_keys
 
 APIS = ["exa", "valyu", "parallel", "linkup", "keenable", "firecrawl"]
 

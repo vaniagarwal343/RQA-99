@@ -1,6 +1,6 @@
 from types import SimpleNamespace
 
-from rqa100 import judge
+from rqa99 import judge
 
 DOC = "Cadmium (Cd) accumulates in the human placenta,\nwhere it induces metallothionein. Zinc transfer to the fetus falls."
 

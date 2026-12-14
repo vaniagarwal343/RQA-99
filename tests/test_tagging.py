@@ -1,6 +1,6 @@
 import pytest
 
-from rqa100 import tagging
+from rqa99 import tagging
 
 
 def test_prompt_shows_only_question_and_item_text():

@@ -88,7 +88,7 @@ def call(api: str, question: str, *, blocklist: list[str] | None | str = "config
         blocklist = accepted_blocklist(spec, load_blocklist())
     body = body_override if body_override is not None else render(spec["body"], question, blocklist)
     headers = {spec["auth_header"]: spec["auth_prefix"] + require(keys, spec["key_env"]),
-               "Content-Type": "application/json", "User-Agent": "rqa100/0.1"}
+               "Content-Type": "application/json", "User-Agent": "rqa99/0.1"}
     rec = {
         "api": api, "question": question, "started_at": _now(),
         "request": {"method": spec["method"], "url": spec["url"], "body": body},

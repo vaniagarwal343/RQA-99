@@ -147,7 +147,7 @@ def call(system: str, prompt: str, schema: dict | None = None, *, model: str = M
         started = datetime.now(timezone.utc).isoformat()
         t0 = time.monotonic()
         try:
-            with tempfile.TemporaryDirectory(prefix="rqa100-judge-") as cwd:
+            with tempfile.TemporaryDirectory(prefix="rqa99-judge-") as cwd:
                 p = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
                                    cwd=cwd, env=_judge_env(), timeout=timeout_s)
             latency = time.monotonic() - t0
